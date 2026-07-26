@@ -1,6 +1,5 @@
 # AI-powered-anomaly-detection-honeywell
-<<<<<<< HEAD
-# 🛡️ Honeywell Cyber Anomaly Detection System
+
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![Python](https://img.shields.io/badge/python-3.9%2B-green)
@@ -256,11 +255,6 @@ This project is created for the **Honeywell Hackathon** and is available for edu
 
 ---
 
-## 👥 Contributors
-
-- **Team** - AI-Powered Cybersecurity Solution
-
----
 
 ## 🙏 Acknowledgments
 
@@ -271,5 +265,4 @@ This project is created for the **Honeywell Hackathon** and is available for edu
 
 ---
 =======
-# AI-powered-anomaly-detection-honeywell
->>>>>>> 536ff3eff8be2a8d0dd59bdfaeabfa5ac95cfc72
+
